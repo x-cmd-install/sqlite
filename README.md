@@ -14,11 +14,11 @@ x install sqlite
 
 ## Code insight
 
-Total: **435,725** lines of code across **512** files in the top 5 languages.
+Total: **435,764** lines of code across **512** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 323,897 | 95,136 | 28,348 | 320 |
+| C | 323,935 | 95,159 | 28,351 | 320 |
 | Tcl | 28,468 | 7,559 | 2,947 | 110 |
 | Autoconf | 26,097 | 2,045 | 1,038 | 13 |
 | JavaScript | 17,692 | 11,251 | 1,075 | 41 |
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,369 · **Forks**: 1,750 · **Open issues**: 0 · **Contributors**: 1
+- **Stars**: 11,389 · **Forks**: 1,755 · **Open issues**: 0 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 26 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 33667
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 26 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 33669
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 0 | 0 | 6 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 0 | 0 | 9 | 0 | 0 | 0 |
-| last720d | 2024-12-22 | 0 | 0 | 16 | 0 | 0 | 4332 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 0 | 0 | 9 | 0 | 0 | 0 |
+| last720d | 2024-12-23 | 0 | 0 | 16 | 0 | 0 | 4333 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for sqlite lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:17:06Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:19:09Z._
