@@ -14,15 +14,15 @@ x install sqlite
 
 ## Code insight
 
-Total: **441,384** lines of code across **526** files in the top 5 languages.
+Total: **441,620** lines of code across **526** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 326,927 | 96,297 | 28,529 | 326 |
+| C | 326,965 | 96,313 | 28,530 | 326 |
 | Tcl | 28,914 | 7,706 | 2,981 | 111 |
-| Autoconf | 26,262 | 2,050 | 1,041 | 13 |
+| Autoconf | 26,343 | 2,051 | 1,042 | 13 |
 | JavaScript | 17,925 | 11,352 | 1,074 | 44 |
-| Sql | 12,972 | 263 | 582 | 32 |
+| Sql | 13,089 | 266 | 587 | 32 |
 
 ## OpenSSF Scorecard
 
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,406 · **Forks**: 1,764 · **Open issues**: 0 · **Contributors**: 1
+- **Stars**: 11,417 · **Forks**: 1,765 · **Open issues**: 0 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 26 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 33825
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 26 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 33834
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 6 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 0 | 0 | 9 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 0 | 0 | 16 | 0 | 0 | 4483 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 0 | 0 | 9 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 0 | 0 | 16 | 0 | 0 | 4489 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for sqlite lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:45:30Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:30:19Z._
