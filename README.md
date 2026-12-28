@@ -14,15 +14,15 @@ x install sqlite
 
 ## Code insight
 
-Total: **441,193** lines of code across **526** files in the top 5 languages.
+Total: **441,278** lines of code across **526** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 325,862 | 93,894 | 28,229 | 326 |
+| C | 325,889 | 93,925 | 28,232 | 326 |
 | Tcl | 28,925 | 7,710 | 2,982 | 111 |
 | Autoconf | 26,366 | 2,084 | 1,041 | 13 |
 | JavaScript | 17,949 | 11,355 | 1,074 | 44 |
-| Sql | 13,416 | 299 | 600 | 32 |
+| Sql | 13,474 | 299 | 600 | 32 |
 
 ## OpenSSF Scorecard
 
@@ -41,41 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,467 · **Forks**: 1,774 · **Open issues**: 0 · **Contributors**: 1
+- **Stars**: 11,476 · **Forks**: 1,776 · **Open issues**: 0 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 26 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 33909
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 26 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 33915
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 0 | 0 | 6 | 0 | 0 | 0 |
-| 360d | 2026-01-01 | 0 | 0 | 9 | 0 | 0 | 0 |
-| last720d | 2025-01-06 | 0 | 0 | 16 | 0 | 0 | 4542 |
-
-## Distribution status
-
-Reported by **751** distros on [repology.org](https://repology.org/project/sqlite). **120** are ✅ on the latest upstream release, **306** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.55.0` | ✅ latest |
-| Debian 14 | `3.55.0` | ✅ latest |
-| Debian 13 | `3.46.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.46.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.45.1` | ⚠️ outdated |
-| Arch | `3.55.0` | ✅ latest |
-| Homebrew | `3.55.0` | ✅ latest |
-| Fedora rawhide | `3.55.0` | ✅ latest |
-| Nix unstable | `3.54.1` | ⚠️ outdated |
-| Void | `3.55.0` | ✅ latest |
-| Alpine edge | `3.55.0` | ✅ latest |
-| openSUSE Tumbleweed | `3.55.0` | ✅ latest |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 360d | 2026-01-02 | 0 | 0 | 9 | 0 | 0 | 0 |
+| last720d | 2025-01-07 | 0 | 0 | 16 | 0 | 0 | 4544 |
 
 ## Improve this data
 
@@ -86,4 +67,4 @@ Install metadata for sqlite lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:50:21Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:47:53Z._
