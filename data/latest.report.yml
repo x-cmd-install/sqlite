@@ -2,35 +2,35 @@ about:
   description: "Official Git mirror of the SQLite source tree"
   license: NOASSERTION
   homepage: 
-  head: d30fb65
+  head: 29779ff
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T08:07:22Z
+  collectedAt: 2027-01-02T07:17:42Z
 timeline:
   created: 2019-03-18
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 11523
+  star: 11536
   watcher: 154
-  fork: 1783
+  fork: 1785
   release: 0
   contributor: 1
   pullRequest: 54
   issue: 0
 language:
-  C: 15873859
+  C: 15876275
   Tcl: 1453226
-  JavaScript: 1132594
+  JavaScript: 1141082
   Java: 471722
-  Makefile: 220093
+  Makefile: 219994
   PLpgSQL: 192500
   Shell: 132550
-  HTML: 101566
+  HTML: 102991
   Yacc: 84155
   Batchfile: 37887
   C#: 23719
@@ -38,10 +38,10 @@ language:
   Roff: 5315
   CSS: 2823
   Python: 2389
-totalBytes: 19740063
+totalBytes: 19752293
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -49,7 +49,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -57,7 +57,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 3
@@ -65,7 +65,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 5
@@ -73,7 +73,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 9
@@ -81,28 +81,28 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
     openPR: 16
     closedIssue: 0
     openIssue: 0
-    commit: 4648
+    commit: 4654
 total:
   release: 0
   mergedPR: 0
   openPR: 26
   closedIssue: 0
   openIssue: 0
-  commit: 34033
+  commit: 34043
 ---
 path: /home/runner/.x-repo/github.com/sqlite/sqlite
-collectedAt: 2027-01-01T08:08:57Z
+collectedAt: 2027-01-02T07:19:05Z
 loc:
   C:
-    code: 326451
-    comments: 93912
-    blanks: 28182
+    code: 326495
+    comments: 93928
+    blanks: 28184
     files: 325
   Tcl:
     code: 28932
@@ -115,17 +115,17 @@ loc:
     blanks: 1042
     files: 13
   JavaScript:
-    code: 17949
-    comments: 11364
-    blanks: 1075
-    files: 44
+    code: 18146
+    comments: 11412
+    blanks: 1093
+    files: 46
   Sql:
     code: 13957
     comments: 385
     blanks: 625
     files: 32
   CHeader:
-    code: 9987
+    code: 9989
     comments: 10426
     blanks: 1399
     files: 54
@@ -140,10 +140,10 @@ loc:
     blanks: 261
     files: 20
   Html:
-    code: 2369
+    code: 2404
     comments: 47
     blanks: 108
-    files: 21
+    files: 22
   Happy:
     code: 2232
     comments: 0
@@ -200,10 +200,10 @@ loc:
     blanks: 229
     files: 18
 total:
-  code: 443847
-  comments: 165859
-  blanks: 39214
-  files: 742
+  code: 444130
+  comments: 165923
+  blanks: 39234
+  files: 745
 ---
 date: "2026-12-14"
 repo:
